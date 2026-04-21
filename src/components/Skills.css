@@ -1,0 +1,60 @@
+.skills-list {
+    display: flex;
+    flex-direction: column;
+    gap: .85rem;
+    margin-bottom: 1.5rem;
+}
+
+.skill-row {
+    display: grid;
+    grid-template-columns: 110px 1fr 44px;
+    align-items: center;
+    gap: 1rem;
+    animation: fadeInUp .5s ease both;
+}
+
+.skill-name {
+    color: var(--text);
+    font-size: .82rem;
+    letter-spacing: .06em;
+}
+
+.skill-bar-track {
+    height: 3px;
+    background: var(--border-hi);
+    position: relative;
+    overflow: hidden;
+}
+
+.skill-bar-fill {
+    height: 100%;
+    width: var(--w);
+    background: linear-gradient(90deg, var(--accent-dim), var(--accent));
+    box-shadow: 0 0 6px var(--accent-glow);
+    transform-origin: left;
+    animation: barGrow .8s ease both;
+    animation-delay: inherit;
+}
+
+@keyframes barGrow {
+    from {
+        transform: scaleX(0);
+    }
+
+    to {
+        transform: scaleX(1);
+    }
+}
+
+.skill-pct {
+    color: var(--text-dim);
+    font-size: .72rem;
+    text-align: right;
+}
+
+.skills-note {
+    color: var(--text-dim);
+    font-size: .75rem;
+    letter-spacing: .05em;
+    margin-top: .5rem;
+}

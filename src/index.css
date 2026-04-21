@@ -1,0 +1,183 @@
+/* =============================================
+   ADDER.DEV — Terminal Monochromatic Portfolio
+   ============================================= */
+
+@import url('https://fonts.googleapis.com/css2?family=Share+Tech+Mono&display=swap');
+
+:root {
+  --bg:        #0a0a0a;
+  --bg-2:      #0f0f0f;
+  --bg-3:      #141414;
+  
+  /* Green Theme (Default) */
+  --green:     #00ff41;
+  --green-dim: #00b82e;
+  --green-glow:#00ff4133;
+
+  /* Red Theme */
+  --red:       #ff3131;
+  --red-dim:   #b82e2e;
+  --red-glow:  #ff313133;
+
+  /* Yellow Theme */
+  --yellow:    #ffde31;
+  --yellow-dim:#b8a52e;
+  --yellow-glow:#ffde3133;
+
+  /* Accent Variables - Default to Green */
+  --accent:      var(--green);
+  --accent-dim:  var(--green-dim);
+  --accent-glow: var(--green-glow);
+
+  --text:      #c8c8c8;
+  --text-dim:  #666666;
+  --border:    #1f1f1f;
+  --border-hi: #2e2e2e;
+  --font:      'Share Tech Mono', 'Courier New', monospace;
+  --nav-h:     56px;
+}
+
+[data-theme="red"] {
+  --accent:      var(--red);
+  --accent-dim:  var(--red-dim);
+  --accent-glow: var(--red-glow);
+}
+
+[data-theme="yellow"] {
+  --accent:      var(--yellow);
+  --accent-dim:  var(--yellow-dim);
+  --accent-glow: var(--yellow-glow);
+}
+
+[data-theme="green"] {
+  --accent:      var(--green);
+  --accent-dim:  var(--green-dim);
+  --accent-glow: var(--green-glow);
+}
+
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+html { scroll-behavior: smooth; }
+
+body {
+  background: var(--bg);
+  color: var(--text);
+  font-family: var(--font);
+  overflow-x: hidden;
+  line-height: 1.7;
+}
+
+/* Scanlines overlay */
+body::before {
+  content: '';
+  pointer-events: none;
+  position: fixed;
+  inset: 0;
+  z-index: 9999;
+  background: repeating-linear-gradient(
+    0deg,
+    transparent,
+    transparent 2px,
+    rgba(0,0,0,0.07) 2px,
+    rgba(0,0,0,0.07) 4px
+  );
+}
+
+/* ── Scrollbar ── */
+::-webkit-scrollbar { width: 4px; }
+::-webkit-scrollbar-track { background: var(--bg); }
+::-webkit-scrollbar-thumb { background: var(--accent-dim); }
+
+/* ── Selection ── */
+::selection { background: var(--accent); color: var(--bg); }
+
+/* ── Utilities ── */
+.container {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 0 1.5rem;
+}
+
+.section {
+  padding: 5rem 0;
+  border-bottom: 1px solid var(--border);
+  scroll-margin-top: var(--nav-h);
+}
+
+.hero {
+  scroll-margin-top: var(--nav-h);
+}
+
+.section-label {
+  color: var(--accent);
+  font-size: .75rem;
+  letter-spacing: .2em;
+  text-transform: uppercase;
+  margin-bottom: .5rem;
+  opacity: .8;
+}
+
+.section-title {
+  font-size: 1.5rem;
+  color: var(--text);
+  margin-bottom: 2.5rem;
+  position: relative;
+  display: inline-block;
+}
+
+.section-title::after {
+  content: '';
+  display: block;
+  height: 1px;
+  background: linear-gradient(90deg, var(--accent), transparent);
+  margin-top: .4rem;
+  width: 100%;
+}
+
+/* ── Cursor blink ── */
+@keyframes blink {
+  0%, 100% { opacity: 1; }
+  50%       { opacity: 0; }
+}
+.cursor {
+  display: inline-block;
+  color: var(--accent);
+  animation: blink 1s step-end infinite;
+}
+
+/* ── Typing effect ── */
+@keyframes typing {
+  from { width: 0; }
+  to   { width: 100%; }
+}
+
+/* ── Glow pulse ── */
+@keyframes glow {
+  0%, 100% { text-shadow: 0 0 8px var(--accent-glow); }
+  50%       { text-shadow: 0 0 20px var(--accent), 0 0 40px var(--accent-glow); }
+}
+
+/* ── Float ── */
+@keyframes floatY {
+  0%, 100% { transform: translateY(0); }
+  50%       { transform: translateY(-6px); }
+}
+
+/* ── Fade in up ── */
+@keyframes fadeInUp {
+  from { opacity: 0; transform: translateY(24px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+.fade-in { animation: fadeInUp .6s ease both; }
+.delay-1 { animation-delay: .1s; }
+.delay-2 { animation-delay: .2s; }
+.delay-3 { animation-delay: .3s; }
+.delay-4 { animation-delay: .4s; }
+.delay-5 { animation-delay: .5s; }
+.delay-6 { animation-delay: .6s; }
+
+/* ── Responsive ── */
+@media (max-width: 600px) {
+  .section { padding: 3.5rem 0; }
+}

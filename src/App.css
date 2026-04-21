@@ -1,0 +1,17 @@
+/* App-level styles — footer, text-dim helper */
+
+.text-dim {
+  color: var(--text-dim);
+}
+
+.footer {
+  padding: 1.5rem 0;
+  border-top: 1px solid var(--border);
+  font-size: .78rem;
+  letter-spacing: .06em;
+}
+
+.footer .container {
+  display: flex;
+  gap: 0;
+}
