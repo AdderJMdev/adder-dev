@@ -16,7 +16,7 @@ const projectsList = {
       desc: "Un landing page, minimalista y elegante.",
       tags: ["astro"],
       status: "live",
-      link: "#",
+      link: "https://axismadrid.com/",
     },
     {
       id: "03",
@@ -24,7 +24,7 @@ const projectsList = {
       desc: "Aplicación de escritorio ERP/CRM/POS para Windows, administra mejor tu negocio facilmente y llévalo al siguiente nivel.",
       tags: ["rust", "tauri", "react"],
       status: "wip",
-      link: "#",
+      link: "https://github.com/AdderJMdev/MINI-GOCIO",
     },
     {
       id: "04",
@@ -32,7 +32,7 @@ const projectsList = {
       desc: "Simple app para cargar complementos sin límites y rápido a Minecraft Bedrock.",
       tags: ["python"],
       status: "live",
-      link: "#",
+      link: "https://drive.google.com/file/d/16umL4RcnlV6uja5-_mmViEMYHoS3jWKm/view?usp=drive_link",
     },
   ],
   us: [
@@ -50,7 +50,7 @@ const projectsList = {
       desc: "A landing page, minimalist and elegant.",
       tags: ["astro"],
       status: "live",
-      link: "#",
+      link: "https://axismadrid.com/",
     },
     {
       id: "03",
@@ -58,7 +58,7 @@ const projectsList = {
       desc: "Desktop application ERP/CRM/POS for Windows, manage your business easily and take it to the next level.",
       tags: ["rust", "tauri", "react"],
       status: "wip",
-      link: "#",
+      link: "https://github.com/AdderJMdev/MINI-GOCIO",
     },
     {
       id: "04",
@@ -66,7 +66,7 @@ const projectsList = {
       desc: "Simple app to load addons without limits and fast to Minecraft Bedrock.",
       tags: ["python"],
       status: "live",
-      link: "#",
+      link: "https://drive.google.com/file/d/16umL4RcnlV6uja5-_mmViEMYHoS3jWKm/view?usp=drive_link",
     },
   ],
 };
