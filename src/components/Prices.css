@@ -1,0 +1,203 @@
+.prices-page {
+    padding: 4rem 0 6rem;
+    min-height: calc(100vh - var(--nav-h));
+}
+
+.prices-nav {
+    margin-bottom: 2rem;
+}
+
+.back-link {
+    background: none;
+    border: none;
+    color: var(--text-dim);
+    font-family: var(--font);
+    font-size: 0.85rem;
+    cursor: pointer;
+    padding: 0;
+    transition: color 0.2s;
+    letter-spacing: 0.05em;
+}
+
+.back-link:hover {
+    color: var(--accent);
+}
+
+.prices-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(380px, 1fr));
+    gap: 2rem;
+    margin-top: 1rem;
+    margin-bottom: 3rem;
+}
+
+.price-card {
+    border: 1px solid var(--border-hi);
+    background: var(--bg-2);
+    display: flex;
+    flex-direction: column;
+}
+
+.price-body {
+    padding: 1.5rem;
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 1.2rem;
+}
+
+.price-name {
+    font-size: 1.1rem;
+    color: var(--accent);
+    letter-spacing: 0.05em;
+}
+
+.price-desc {
+    font-size: 0.85rem;
+    color: var(--text-dim);
+    line-height: 1.6;
+}
+
+.price-image {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    border: 1px solid var(--border-hi);
+    border-radius: 4px;
+    filter: grayscale(40%) contrast(1.1);
+    transition: all 0.3s ease;
+}
+
+.price-image:hover {
+    filter: grayscale(0%) contrast(1.2);
+    border-color: var(--accent);
+}
+
+.price-features {
+    list-style: none;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+    font-size: 0.8rem;
+    color: var(--text);
+    flex: 1;
+}
+
+.price-bullet {
+    color: var(--accent);
+    margin-right: 0.5rem;
+}
+
+.price-footer {
+    border-top: 1px solid var(--border);
+    padding-top: 1.2rem;
+    margin-top: auto;
+}
+
+.price-tag-row {
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    margin-bottom: 0.8rem;
+}
+
+.price-amount-btn {
+    display: inline-block;
+    background: var(--accent);
+    color: var(--bg);
+    padding: 0.2rem 0.6rem;
+    font-size: 1rem;
+    font-weight: bold;
+    border: none;
+    font-family: var(--font);
+    cursor: pointer;
+    position: relative;
+    transition: box-shadow 0.2s;
+}
+
+.price-amount-btn::before,
+.price-amount-btn::after {
+    content: attr(data-text);
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: var(--accent);
+    color: var(--bg);
+    padding: 0.2rem 0.6rem;
+    box-sizing: border-box;
+    display: flex;
+    align-items: center;
+}
+
+.price-amount-btn::before {
+    left: 2px;
+    text-shadow: -2px 0 var(--red);
+    clip: rect(44px, 450px, 56px, 0);
+    animation: glitch-anim 2s infinite linear alternate-reverse;
+}
+
+.price-amount-btn::after {
+    left: -2px;
+    text-shadow: -2px 0 var(--accent);
+    clip: rect(44px, 450px, 56px, 0);
+    animation: glitch-anim2 1s infinite linear alternate-reverse;
+}
+
+.price-amount-btn:hover {
+    box-shadow: 0 0 15px var(--accent-glow);
+    animation: glitch-vibration .3s infinite;
+}
+
+@keyframes glitch-vibration {
+    0% { transform: translate(0); }
+    20% { transform: translate(-2px, 2px); }
+    40% { transform: translate(-2px, -2px); }
+    60% { transform: translate(2px, 2px); }
+    80% { transform: translate(2px, -2px); }
+    100% { transform: translate(0); }
+}
+
+@keyframes glitch-anim {
+  0% { clip: rect(31px, 9999px, 94px, 0); }
+  20% { clip: rect(62px, 9999px, 42px, 0); }
+  40% { clip: rect(16px, 9999px, 78px, 0); }
+  60% { clip: rect(43px, 9999px, 84px, 0); }
+  80% { clip: rect(91px, 9999px, 12px, 0); }
+  100% { clip: rect(65px, 9999px, 85px, 0); }
+}
+
+@keyframes glitch-anim2 {
+  0% { clip: rect(67px, 9999px, 51px, 0); }
+  20% { clip: rect(92px, 9999px, 74px, 0); }
+  40% { clip: rect(32px, 9999px, 64px, 0); }
+  60% { clip: rect(11px, 9999px, 24px, 0); }
+  80% { clip: rect(85px, 9999px, 33px, 0); }
+  100% { clip: rect(46px, 9999px, 14px, 0); }
+}
+
+.price-detail {
+    font-size: 0.75rem;
+    color: var(--text-dim);
+    line-height: 1.5;
+}
+
+.prices-additional {
+    color: var(--text-dim);
+    font-size: 0.8rem;
+    letter-spacing: 0.05em;
+    border-top: 1px solid var(--border-hi);
+    padding-top: 1.5rem;
+}
+
+@media (max-width: 600px) {
+    .prices-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .price-name {
+        font-size: 1rem;
+    }
+}

@@ -9,7 +9,7 @@ const metodologiasList = {
     },
     {
       icon: ">",
-      label: "vibe-driven dev",
+      label: "creative dev",
       desc: "Combino intuición creativa con herramientas de IA para iterar rápido.",
     },
     {
@@ -31,7 +31,7 @@ const metodologiasList = {
     },
     {
       icon: ">",
-      label: "vibe-driven dev",
+      label: "creative dev",
       desc: "I combine creative intuition with AI tools to iterate fast.",
     },
     {
@@ -95,7 +95,7 @@ export default function About({ lang = "es" }) {
                 </p>
                 <p>
                   <span className="t-key">{content.role} </span>
-                  <span className="t-val">Junior Developer / Vibe Coder</span>
+                  <span className="t-val">Junior Developer / Software Engineer</span>
                 </p>
                 <p>
                   <span className="t-key">{content.location} </span>

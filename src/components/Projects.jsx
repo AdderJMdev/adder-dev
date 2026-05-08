@@ -4,19 +4,19 @@ const projectsList = {
   es: [
     {
       id: "01",
-      name: "Adder CN Store",
-      desc: "Mi tienda virtual en proceso.",
-      tags: ["react", "node.js"],
-      status: "wip",
-      link: "#",
-    },
-    {
-      id: "02",
       name: "axismadrid.com",
       desc: "Un landing page, minimalista y elegante.",
       tags: ["astro"],
       status: "live",
       link: "https://axismadrid.com/",
+    },
+    {
+      id: "02",
+      name: "Inversiones 360",
+      desc: "Sitio web para inmobiliaria personalizado a preferencia del cliente.",
+      tags: ["astro"],
+      status: "live",
+      link: "https://remarkable-pony-98066c.netlify.app/",
     },
     {
       id: "03",
@@ -32,25 +32,25 @@ const projectsList = {
       desc: "Simple app para cargar complementos sin límites y rápido a Minecraft Bedrock.",
       tags: ["python"],
       status: "live",
-      link: "https://drive.google.com/file/d/16umL4RcnlV6uja5-_mmViEMYHoS3jWKm/view?usp=drive_link",
+      link: "https://modbay.org/mods/5831-mcbloader.html#download-links-section",
     },
   ],
   us: [
     {
       id: "01",
-      name: "Adder CN Store",
-      desc: "My virtual store in progress.",
-      tags: ["react", "node.js"],
-      status: "wip",
-      link: "#",
-    },
-    {
-      id: "02",
       name: "axismadrid.com",
       desc: "A landing page, minimalist and elegant.",
       tags: ["astro"],
       status: "live",
       link: "https://axismadrid.com/",
+    },
+    {
+      id: "02",
+      name: "Inversiones 360",
+      desc: "Real estate website customized to client preferences.",
+      tags: ["astro"],
+      status: "live",
+      link: "https://remarkable-pony-98066c.netlify.app/",
     },
     {
       id: "03",
@@ -66,7 +66,7 @@ const projectsList = {
       desc: "Simple app to load addons without limits and fast to Minecraft Bedrock.",
       tags: ["python"],
       status: "live",
-      link: "https://drive.google.com/file/d/16umL4RcnlV6uja5-_mmViEMYHoS3jWKm/view?usp=drive_link",
+      link: "https://modbay.org/mods/5831-mcbloader.html#download-links-section",
     },
   ],
 };

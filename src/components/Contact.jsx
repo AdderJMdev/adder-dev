@@ -1,7 +1,7 @@
 import { useState } from "react";
 import "./Contact.css";
 
-export default function Contact({ lang = "es" }) {
+export default function Contact({ lang = "es", onQuoteClick }) {
   const [copied, setCopied] = useState(false);
   const email = "adderjm743@gmail.com";
 
@@ -15,6 +15,7 @@ export default function Contact({ lang = "es" }) {
   const content = {
     es: {
       title: "contacto",
+      quote: "cotizar precio",
       echo: "hablemos",
       response: "Estoy abierto a proyectos freelance, colaboraciones y oportunidades de trabajo. Si tienes una idea rara o un problema interesante, escríbeme.",
       copy: "[copiar]",
@@ -25,6 +26,7 @@ export default function Contact({ lang = "es" }) {
     },
     us: {
       title: "contact",
+      quote: "get a quote",
       echo: "let's talk",
       response: "I'm open to freelance projects, collaborations and job opportunities. If you have a weird idea or an interesting problem, write to me.",
       copy: "[copy]",
@@ -39,7 +41,16 @@ export default function Contact({ lang = "es" }) {
     <section id="contact" className="section contact">
       <div className="container">
         <p className="section-label">05 // ping me</p>
-        <h2 className="section-title">{content.title}</h2>
+        <div className="contact-header">
+          <h2 className="section-title">{content.title}</h2>
+          <button 
+            className="quote-btn" 
+            onClick={onQuoteClick}
+            data-text={content.quote}
+          >
+            {content.quote}
+          </button>
+        </div>
 
         <div className="contact-card">
           <div className="terminal-header">

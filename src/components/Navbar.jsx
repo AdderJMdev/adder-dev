@@ -6,7 +6,7 @@ const translations = {
     us: { about: 'about', projects: 'projects', skills: 'skills', contact: 'contact' }
 }
 
-export default function Navbar({ lang, toggleLang }) {
+export default function Navbar({ lang, toggleLang, onNavigate }) {
     const [scrolled, setScrolled] = useState(false)
     const [menuOpen, setMenuOpen] = useState(false)
 
@@ -26,10 +26,16 @@ export default function Navbar({ lang, toggleLang }) {
     const handleLinkClick = (e, href) => {
         setMenuOpen(false);
         if (href.startsWith('#')) {
+            if (onNavigate) {
+                onNavigate('portfolio');
+            }
+            
             const targetId = href.substring(1);
-            const element = document.getElementById(targetId);
-            if (element) {
-                setTimeout(() => {
+            
+            // Wait for view to switch and element to be in DOM
+            setTimeout(() => {
+                const element = document.getElementById(targetId);
+                if (element) {
                     const navHeight = parseInt(getComputedStyle(document.documentElement).getPropertyValue('--nav-h')) || 56;
                     const elementPosition = element.getBoundingClientRect().top;
                     const offsetPosition = elementPosition + window.pageYOffset - navHeight;
@@ -38,8 +44,8 @@ export default function Navbar({ lang, toggleLang }) {
                         top: offsetPosition,
                         behavior: 'smooth'
                     });
-                }, 10);
-            }
+                }
+            }, 50);
         }
     };
 

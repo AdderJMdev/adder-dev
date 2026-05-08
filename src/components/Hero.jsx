@@ -2,8 +2,8 @@ import { useEffect, useState } from 'react'
 import './Hero.css'
 
 const rolesList = {
-    es: ['desarrollador junior', 'vibe coder', 'constructor de cosas', 'entusiasta de linux'],
-    us: ['junior developer', 'vibe coder', 'builder of things', 'linux enthusiast']
+    es: ['desarrollador junior', 'creative developer', 'constructor de cosas', 'entusiasta de linux'],
+    us: ['junior developer', 'creative developer', 'builder of things', 'linux enthusiast']
 }
 
 export default function Hero({ lang = 'es' }) {
